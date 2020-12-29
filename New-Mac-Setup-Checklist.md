@@ -1,2 +1,0 @@
-- [ ] system preferences
-- [ ] app preferences
