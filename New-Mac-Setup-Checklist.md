@@ -1,2 +1,2 @@
-[] system preferences
-[] app preferences
+- [ ] system preferences
+- [ ] app preferences
