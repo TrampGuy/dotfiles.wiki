@@ -24,6 +24,7 @@
   - [ ] Remove Automatically adjust brightness & True color
 - Date & Time
   - [ ] [Clock] Show date and time in menu bar
+  - [ ] [Clock] Use a 24-hour clock
 #### App Preferences
 - Finder
   - [ ] [View] as Columns
