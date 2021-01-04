@@ -1,4 +1,5 @@
-### OS Settings (look, feel, behaviour)
+- [ ] Update System
+### 1. System Settings
 #### System Preferences
 - General
   - [ ] Appearance - Dark
@@ -38,3 +39,6 @@
 #### Notification Center
 - [ ] Customize to your liking (Weather & World clock)
 
+### 2. Install Homebrew
+- [ ] Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` as described here [Homebrew](https://brew.sh/)
+> The script will require you to install Xocde CLT.
