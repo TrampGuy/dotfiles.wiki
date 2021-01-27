@@ -7,6 +7,7 @@
   - [ ] Size - Reduce
   - [ ] Minimize windows into application icon
 - Mission Control
+  - [ ] Uncheck Automatically rearrange Spaces based on most recent use
   - [ ] Group windows by application
   - [ ] Remove/change `Mission Control` & `Application windows` shortcuts (current ones often conflict with text editors/ide's)
 - Sound
@@ -38,6 +39,8 @@
 - [ ] Battery - Show precetage
 #### Notification Center
 - [ ] Customize to your liking (Weather & World clock)
+
+***
 
 ### 2. Install Homebrew
 - [ ] Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` as described here [Homebrew](https://brew.sh/)
