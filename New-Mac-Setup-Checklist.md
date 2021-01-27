@@ -1,6 +1,6 @@
 - [ ] Update System
-### 1. System Settings
-#### System Preferences
+## 1. System Settings
+### System Preferences
 - General
   - [ ] Appearance - Dark
 - Dock
@@ -27,7 +27,7 @@
 - Date & Time
   - [ ] [Clock] Show date and time in menu bar
   - [ ] [Clock] Use a 24-hour clock
-#### App Preferences
+### App Preferences
 - Finder
   - [ ] [View] as Columns
   - [ ] [View] Show Path Bar
@@ -35,13 +35,13 @@
   - [ ] [Preferences] Sidebar > Favorites > show Home (~)
   - [ ] [Preferences] Sidebar > Locations > show hard disks
   - [ ] [Preferences] Advance > Show all file extensions
-####  Menu Bar
+###  Menu Bar
 - [ ] Battery - Show precetage
-#### Notification Center
+### Notification Center
 - [ ] Customize to your liking (Weather & World clock)
 
 ***
 
-### 2. Install Homebrew
+## 2. Install Homebrew
 - [ ] Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` as described here [Homebrew](https://brew.sh/)
 > The script will require you to install Xocde CLT.
